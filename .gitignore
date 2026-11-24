@@ -1,0 +1,7 @@
+# Security: Block sensitive files and credentials
+**/.env
+**/.ssh/
+**/*_history
+**/.bash_history
+**/.local/share/fish/fish_history
+
