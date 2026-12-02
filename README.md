@@ -2,6 +2,10 @@
 
 # Maverick Dotfiles
 ### `<Solo Is The Source Code/>`
+![CachyOS](https://img.shields.io/badge/OS-CachyOS-00C2A8?style=flat-square&logo=archlinux&logoColor=white)
+![Hyprland](https:/img.shields.io/badge/WM-Hyprland-58E1FF?style=flat-square&logo=wayland&logoColor=black)
+![Fish Shell](https:/img.shields.io/badge/Shell-Fish-4AAE4C?style=flat-square&logo=gnubash&logoColor=white)
+[![License: MIT](https:/img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
 
 *A low-latency, keyboard-centric Wayland workstation engineered for CachyOS—featuring modular Lua window management, kernel-level `keyd` input layers, and a silent TTY1 boot pipeline.*
@@ -65,6 +69,8 @@ No bloated graphical display managers (`SDDM`, `GDM`, or `LightDM`). The system 
 | **System Fetch** | `fastfetch` | `~/.config/fastfetch/` |
 
 ---
+> [!WARNING]
+> `install.sh` targets **Arch / CachyOS** systems, and `dotfiles checkout -f` will overwrite conflicting configs in `$HOME`. Back up your existing configurations before proceeding.
 
 ## 🚀 Automated Deployment
 
@@ -95,7 +101,7 @@ dotfiles config --local status.showUntrackedFiles no
 ## 📂 Repository Topology
 
 ```text
-maverick-dotfiles/
+jodrohan-dotfiles/
 ├── .config/
 │   ├── fastfetch/                # Custom ASCII & hardware telemetry layout
 │   ├── fish/
@@ -111,8 +117,11 @@ maverick-dotfiles/
 │   └── pkglist.txt               # Explicit CachyOS package manifest (1,764 packages)
 ├── assets/
 │   └── preview.png               # System showcase screenshot
+├── system-backup/           # System backup snapshots & config mirrors
 ├── .bash_profile                 # Fallback TTY auto-start wrapper
 ├── .bashrc                       # Bash environment fallback
+├── LICENSE                  # MIT License
+├── README.md                # Repository documentation
 └── install.sh                    # Unattended system bootstrap script
 ```
 
@@ -158,3 +167,10 @@ Instead of bloated hourly timeline snapshots, system recovery is governed by a d
 | `Ctrl + T` / `Alt + C` | `fzf` + `fd` | Fast file and directory lookup (excludes `.git`, `.dotfiles`, `.wine`, `.cache`) |
 | `Ctrl + R` | `fzf` | Interactive command history search |
 | `warp-on` / `warp-off` | `warp-cli` | On-demand Cloudflare WARP tunnel toggle |
+---
+
+## 🧠 AI Workflows, Launchers & Cheatsheet
+
+* **Ollama AI Buffer Queries:** Custom scripts in `.config/hypr/hyprland/scripts/` send highlighted or clipboard buffer text directly to a local Ollama model for instant queries and assistance.
+* **Fuzzel Launchers:** Lightweight Wayland-native `fuzzel` helper scripts provide fast application launching, script selection, and `snip_to_search` quick-action menus.
+* **Quickshell Keybinds Cheatsheet (`Super + /`):** Dynamically parses Hyprland's `keybinds.lua` to display an interactive overlay of all active desktop and web-app shortcuts.
