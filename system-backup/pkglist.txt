@@ -5,6 +5,7 @@ alsa-firmware
 alsa-plugins
 alsa-utils
 amd-ucode
+antigravity
 ark
 awesome-terminal-fonts
 awww
@@ -227,6 +228,7 @@ python-tzlocal
 python-werkzeug
 python-yaml
 qbittorrent
+quickshell
 rebuild-detector
 reflector
 s-nail
