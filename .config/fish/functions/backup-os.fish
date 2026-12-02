@@ -2,12 +2,19 @@ function backup-os --description "Sync dotfiles, workspace clone, package lists,
     set -l ws_repo "$HOME/workspace/github/jodrohan-dotfiles"
     alias dotfiles="/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
     set -l golden_id (string trim (cat ~/system-backup/golden_baseline_id 2>/dev/null; or echo 522))
+    set -l custom_msg (string join " " -- $argv)
+    set -l ws_msg "Sync docs/assets from workspace: "(date "+%Y-%m-%d %H:%M")
+    set -l dotfiles_msg "Sync system tweaks: "(date "+%Y-%m-%d %H:%M")
+    if test -n "$custom_msg"
+        set ws_msg "$custom_msg"
+        set dotfiles_msg "$custom_msg"
+    end
 
     echo ":: [1/5] Syncing workspace clone ($ws_repo)..."
     if test -d "$ws_repo/.git"
         git -C "$ws_repo" add -A
         if not git -C "$ws_repo" diff --cached --quiet
-            git -C "$ws_repo" commit -m "Sync docs/assets from workspace: "(date "+%Y-%m-%d %H:%M")
+            git -C "$ws_repo" commit -m "$ws_msg"
             git -C "$ws_repo" push origin main
         end
         dotfiles pull --rebase origin main
@@ -28,7 +35,7 @@ function backup-os --description "Sync dotfiles, workspace clone, package lists,
     dotfiles add -u
     dotfiles add ~/system-backup/
     if not dotfiles diff --cached --quiet
-        dotfiles commit -m "Sync system tweaks: "(date "+%Y-%m-%d %H:%M")
+        dotfiles commit -m "$dotfiles_msg"
         dotfiles push origin main
     else
         echo "   -> No new live dotfile changes to commit."
