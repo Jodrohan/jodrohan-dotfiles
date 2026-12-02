@@ -47,7 +47,7 @@ if status is-interactive
     alias warp-on="sudo systemctl start warp-svc.service; and sleep 1; and warp-cli connect"
     alias warp-off="warp-cli disconnect; and sudo systemctl stop warp-svc.service"
 end
-zoxide init fish | source
+
 function yy
     set tmp (mktemp -t "yazi-cwd.XXXXXX")
     yazi $argv --cwd-file="$tmp"
