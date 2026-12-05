@@ -74,8 +74,6 @@ ethtool
 exfatprogs
 f2fs-tools
 fastfetch
-ffmpegthumbnailer
-ffmpegthumbs
 figlet
 filelight
 firewalld
@@ -113,7 +111,6 @@ jfsutils
 john
 kcalc
 kde-gtk-config
-kdegraphics-thumbnailers
 kdeplasma-addons
 keyd
 kinfocenter
