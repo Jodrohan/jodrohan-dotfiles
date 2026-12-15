@@ -1,0 +1,22 @@
+complete -c wifi -f
+complete -c wifi -n "__fish_use_subcommand" -a "c" -d "Open interactive command menu"
+complete -c wifi -n "__fish_use_subcommand" -a "pick" -d "Fuzzy-pick a nearby network (fzf)"
+complete -c wifi -n "__fish_use_subcommand" -a "status" -d "Show status, signal & IP"
+complete -c wifi -n "__fish_use_subcommand" -a "check" -d "Test gateway, internet, DNS & public IP"
+complete -c wifi -n "__fish_use_subcommand" -a "list" -d "Rescan and list nearby networks"
+complete -c wifi -n "__fish_use_subcommand" -a "saved" -d "List saved Wi-Fi profiles"
+complete -c wifi -n "__fish_use_subcommand" -a "pass" -d "Show saved Wi-Fi password (+ QR)"
+complete -c wifi -n "__fish_use_subcommand" -a "watch" -d "Live signal & speed monitor"
+complete -c wifi -n "__fish_use_subcommand" -a "auto" -d "Toggle autoconnect (on/off)"
+complete -c wifi -n "__fish_use_subcommand" -a "hidden" -d "Connect to a hidden SSID"
+complete -c wifi -n "__fish_use_subcommand" -a "forget" -d "Delete a saved Wi-Fi profile"
+complete -c wifi -n "__fish_use_subcommand" -a "portal" -d "Check/open captive portal"
+complete -c wifi -n "__fish_use_subcommand" -a "hotspot" -d "Start a Wi-Fi hotspot"
+complete -c wifi -n "__fish_use_subcommand" -a "down" -d "Disconnect current Wi-Fi"
+complete -c wifi -n "__fish_use_subcommand" -a "on" -d "Turn Wi-Fi radio on"
+complete -c wifi -n "__fish_use_subcommand" -a "off" -d "Turn Wi-Fi radio off"
+complete -c wifi -n "__fish_use_subcommand" -a "fix" -d "Restart iwd & NetworkManager"
+complete -c wifi -n "__fish_use_subcommand" -a "help" -d "Show usage"
+complete -c wifi -n "__fish_use_subcommand; or __fish_seen_subcommand_from forget pass auto" \
+    -a "(nmcli -t -f NAME,TYPE connection show 2>/dev/null | string match '*:802-11-wireless' | string split -m 1 -f 1 :)" \
+    -d "Saved Wi-Fi"
