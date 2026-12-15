@@ -28,7 +28,7 @@ function screen --description "CLI Screen & Hyprland display manager"
     set -l panel (hyprctl monitors 2>/dev/null | string match -r '^Monitor (eDP-[0-9]+)' | string split -f 2 ' ' | head -n 1)
     test -z "$panel"; and set panel "eDP-1"
 
-    switch -- "$cmd"
+    switch "$cmd"
         case c menu -h --help help
             set -l entries \
                 "status\ts              Show brightness, refresh rate & active displays" \

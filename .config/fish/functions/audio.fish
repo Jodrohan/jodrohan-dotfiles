@@ -31,7 +31,7 @@ function audio --description "CLI Audio manager (PipeWire wpctl + fzf)"
         return 0
     end
 
-    switch -- "$cmd"
+    switch "$cmd"
         case c menu -h --help help
             set -l entries \
                 "status\ta              Show current volume, mute & active output" \
