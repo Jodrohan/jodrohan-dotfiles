@@ -1,0 +1,10 @@
+complete -c audio -f
+complete -c audio -n "__fish_use_subcommand" -a "c" -d "Open interactive audio menu"
+complete -c audio -n "__fish_use_subcommand" -a "status" -d "Show volume, mute & active output"
+complete -c audio -n "__fish_use_subcommand" -a "sink" -d "Fuzzy-switch output device"
+complete -c audio -n "__fish_use_subcommand" -a "m" -d "Toggle output mute"
+complete -c audio -n "__fish_use_subcommand" -a "up" -d "Volume +5%"
+complete -c audio -n "__fish_use_subcommand" -a "down" -d "Volume -5%"
+complete -c audio -n "__fish_use_subcommand" -a "mic" -d "Toggle mic mute (or 'a mic pick')"
+complete -c audio -n "__fish_use_subcommand" -a "fix" -d "Restart PipeWire & WirePlumber"
+complete -c audio -n "__fish_seen_subcommand_from mic" -a "pick" -d "Fuzzy-switch mic input"

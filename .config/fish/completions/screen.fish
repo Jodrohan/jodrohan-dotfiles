@@ -1,0 +1,10 @@
+complete -c screen -f
+complete -c screen -n "__fish_use_subcommand" -a "c" -d "Open interactive screen menu"
+complete -c screen -n "__fish_use_subcommand" -a "status" -d "Show brightness, Hz & displays"
+complete -c screen -n "__fish_use_subcommand" -a "up" -d "Brightness +10%"
+complete -c screen -n "__fish_use_subcommand" -a "down" -d "Brightness -10%"
+complete -c screen -n "__fish_use_subcommand" -a "hz" -d "Toggle or set refresh rate (60 / 144)"
+complete -c screen -n "__fish_use_subcommand" -a "night" -d "Toggle blue-light filter (hyprsunset)"
+complete -c screen -n "__fish_use_subcommand" -a "mon" -d "External monitor layout picker"
+complete -c screen -n "__fish_use_subcommand" -a "off" -d "Turn display off (DPMS)"
+complete -c screen -n "__fish_seen_subcommand_from hz" -a "60 144" -d "Refresh rate (Hz)"
