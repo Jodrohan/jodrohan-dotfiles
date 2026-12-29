@@ -5,6 +5,7 @@ alsa-firmware
 alsa-plugins
 alsa-utils
 amd-ucode
+android-tools
 antigravity
 ark
 awesome-terminal-fonts
@@ -229,6 +230,7 @@ quickshell
 rebuild-detector
 reflector
 s-nail
+scrcpy
 seahorse
 sg3_utils
 shellcheck

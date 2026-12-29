@@ -1,5 +1,8 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
+SETUVAR PHONE_CAM_BACK_ORIENT:180
+SETUVAR PHONE_CAM_FRONT_ORIENT:0
+SETUVAR PHONE_IP:10\x2e154\x2e57\x2e218
 SETUVAR __fish_initialized:4300
 SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fisher\x2efish\x1e\x7e/\x2econfig/fish/completions/fisher\x2efish
 SETUVAR _fisher_upgraded_to_4_4:\x1d
